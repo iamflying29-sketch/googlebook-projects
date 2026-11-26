@@ -727,7 +727,12 @@
               <p>While LE Audio plays, the helper stops the Pixel Buds app with Android's regular stop
                 and closes only the idle Classic link. Android's stopped mark keeps the app from
                 reconnecting at once. It lasted 612 milliseconds in my test, and the app's jobs,
-                alarms and notifications stay. I have not heard the flanging since.</p>
+                alarms and notifications stay. It now reacts the moment audio starts: in my last test it
+                acted 3 milliseconds after playback began, and I heard no flanging.</p>
+              <p>After my Bluetooth chip crashed once while I listened, I also removed Bluetooth load
+                that serves no purpose. The helper closes LE links to devices that are not paired once
+                only Lenovo Vantage still holds them, and my phone's cross-device link now runs over
+                Wi-Fi instead of Bluetooth.</p>
               <p>For auto-connect, the helper reads Bluetooth's own log once after each Bluetooth
                 start. Only if the earbuds are missing from the auto-connect list does it re-apply
                 their allowed LE Audio setting, the same call as the LE Audio switch in Settings,
