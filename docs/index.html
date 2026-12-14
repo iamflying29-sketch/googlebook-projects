@@ -694,7 +694,9 @@
               connection while LE Audio plays, because that connection made the sound flange. It
               checks itself after every start, after every system update and whenever I press
               Check now, and the app warns me if anything it relies on stopped working. A warning
-              about a single moment clears itself once the earbuds report again.</p>
+              about a single moment clears itself once the earbuds report again. It also keeps Android's
+              Bluetooth from crashing when LE Audio earbuds disconnect while audio plays: it stops the
+              earbuds' audio clock before the link ends, which avoids a deadlock in the Bluetooth module.</p>
           </div>
           <div class="split">
             <div class="ps problem"><span class="lab">Problem</span>
