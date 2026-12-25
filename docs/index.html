@@ -697,7 +697,10 @@
               about a single moment clears itself once the earbuds report again. It also keeps Android's
               Bluetooth from crashing when LE Audio earbuds disconnect while audio plays: it stops the
               earbuds' audio clock before the link ends, which avoids a deadlock in the Bluetooth module.
-              It reconnects the earbuds to the laptop when they come out of the case after it slept.</p>
+              It reconnects the earbuds to the laptop when they come out of the case after it slept, and
+              never repeats that while the display is off. On my Tab P12 it also restarts Bluetooth at a
+              quiet moment before Bluetooth runs out of file handles, and keeps the setting in place that
+              stops Android from clearing the pictures of my earbuds.</p>
           </div>
           <div class="split">
             <div class="ps problem"><span class="lab">Problem</span>
