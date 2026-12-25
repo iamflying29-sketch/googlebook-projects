@@ -31,3 +31,6 @@
 [submodule "projects/buds-battery-fix"]
 	path = projects/buds-battery-fix
 	url = https://github.com/iamflying29-sketch/googlebook-buds-battery-fix.git
+[submodule "projects/terminal-arrow-key-fix"]
+	path = projects/terminal-arrow-key-fix
+	url = https://github.com/iamflying29-sketch/googlebook-terminal-arrow-key-fix.git

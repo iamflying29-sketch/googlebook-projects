@@ -751,6 +751,37 @@
         </article>
 
         <article class="card">
+          <div class="top"><h3><a class="card-link" href="https://github.com/iamflying29-sketch/googlebook-terminal-arrow-key-fix" target="_blank" rel="noopener">Terminal Arrow Key Fix</a></h3><span class="kind">Linux VM · terminal fix</span></div>
+          <p class="card-hint">Click anywhere on this card to open its code and instructions on GitHub.</p>
+          <div class="ps function"><span class="lab">What it does</span>
+            <p>This fix keeps the arrow keys inside the Linux Terminal, so they move through my text
+              and my command history and no longer jump to the Terminal app's own buttons. It lives
+              completely inside the Terminal's Linux system, changes no app and no GooglebookOS
+              setting, and is built to repair itself when an update replaces the terminal program.</p>
+          </div>
+          <div class="split">
+            <div class="ps problem"><span class="lab">Problem</span>
+              <p>While I was typing in the Linux Terminal, the arrow keys suddenly left the text and
+                moved to the tab, its X and the plus button.</p>
+              <p>The Terminal app shows a web page. When any accessibility service is on, that page
+                sends an arrow key to the shell but does not mark it as dealt with. Since version 161,
+                Android System WebView passes such a key on to the app together with its direction, and
+                the Terminal app then moves the keyboard focus to its tab bar.</p>
+            </div>
+            <div class="ps solution"><span class="lab">Solution</span>
+              <p>The terminal page gets one more small script that marks the four arrow keys as dealt
+                with, while the shell still receives every one of them. A small program adds that page
+                each time the Linux system starts, and it never edits the app's own files. If anything looks
+                different than expected, the Terminal simply starts with its normal page.</p>
+              <p>The first start with the fix is a trial that ends by itself. If a future update brings a new
+                terminal program, the page is built again from it and tested before it is used. If the
+                page ever fails to load, a folder with a certain name in Documents switches the fix off
+                without a working terminal.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
           <div class="top"><h3><a class="card-link" href="https://github.com/iamflying29-sketch/googlebook-waydroid" target="_blank" rel="noopener">Waydroid</a></h3><span class="kind">Linux VM · Android container</span></div>
           <p class="card-hint">Click anywhere on this card to open its code and instructions on GitHub.</p>
           <div class="ps function"><span class="lab">What it does</span>
